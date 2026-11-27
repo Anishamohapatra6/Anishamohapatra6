@@ -4,12 +4,14 @@
 
 Here are some ideas to get you started: -->
 
-- 🔭 I’m currently working on UAM, Robotics, Learning and Controls
-- 🌱 I’m currently learning Deep learning, Robot Learning, Computer Vision and  Machine Learning 
+- 🎓 I’m an MS student in Robotics at the University of Michigan, Ann Arbor
+- 🔭 I’m currently working on memory models for robotic manipulation and semantic safety for robot control, combining vision-language models with control barrier functions and learning-based control
+- 🛩️ Earlier, I worked on optimization-based planning and scheduling for Urban Air Mobility (UAM)
+- 🌱 I’m currently learning Robot Learning, Machine Learning, 3D Robot Perception, and Robot Kinematics, Dynamics and Control
 - 👯 I’m looking to collaborate on Projects and Hackathons
 <!-- - 🤔 I’m looking for help with ... -->
 <!-- - 💬 Ask me about  -->
-- 📫 How to reach me: [Linkedin](https://www.linkedin.com/in/anisha-mohapatra-8ba264178/)
+- 📫 How to reach me: [Linkedin](https://www.linkedin.com/in/anisha-mohapatra-8ba264178/) · [Email](mailto:anishamo@umich.edu) · [Google Scholar](https://scholar.google.com/citations?user=YCLjNKQAAAAJ&hl=en) · [CV](https://drive.google.com/file/d/1Q543Lmm98hRbZMc6AR31wTfy4EZcZ37Z/view?usp=sharing)
 <!-- - 😄 Pronouns: ... -->
 <!-- - ⚡ Fun fact: I Like  --> 
 
@@ -17,5 +19,3 @@ Here are some ideas to get you started: -->
 <img src ="https://github-readme-stats.vercel.app/api/top-langs?username=Anishamohapatra6&show_icons=true&locale=en&layout=compact&hide_border=true&theme=radical" align ="centre">
 <img src ="https://github-readme-streak-stats.herokuapp.com/?user=Anishamohapatra6&theme=black-ice&hide_border=true&stroke=0000&background=0D1117&ring=e05397&fire=e05397&currStreakLabel=e05397">
 <!-- <img src="https://activity-graph.herokuapp.com/graph?username=sachin7695&bg_color=0D1117&color=e05397&line=e05397&point=FFFFFF&hide_border=true&"> -->
-
-
