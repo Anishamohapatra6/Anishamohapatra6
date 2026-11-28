@@ -11,7 +11,7 @@ Here are some ideas to get you started: -->
 - 👯 I’m looking to collaborate on Projects and Hackathons
 <!-- - 🤔 I’m looking for help with ... -->
 <!-- - 💬 Ask me about  -->
-- 📫 How to reach me: [Linkedin](https://www.linkedin.com/in/anisha-mohapatra-8ba264178/) · [Email](mailto:anishamo@umich.edu) · [Google Scholar](https://scholar.google.com/citations?user=YCLjNKQAAAAJ&hl=en) · [CV](https://drive.google.com/file/d/1B8AfXby_JpSmaMWdFxG54xUKVpHoVqk8/view?usp=sharing)
+- 📫 How to reach me: [Linkedin](https://www.linkedin.com/in/anisha-mohapatra-8ba264178/) · [Email](mailto:anishamo@umich.edu) · [Google Scholar](https://scholar.google.com/citations?user=YCLjNKQAAAAJ&hl=en) · [CV](https://drive.google.com/file/d/18oBsB3cBKdKBmtflNqU5PzMBFC01W0lg/view?usp=sharing)
 <!-- - 😄 Pronouns: ... -->
 <!-- - ⚡ Fun fact: I Like  --> 
 
